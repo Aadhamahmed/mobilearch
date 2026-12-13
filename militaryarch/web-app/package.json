@@ -1,0 +1,31 @@
+{
+  "name": "militaryarch-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:annotations": "node test/annotations.test.mjs && node test/waredAnnotations.test.mjs && node test/waredAfterEdit.test.mjs && node test/archiveDates.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^5.3.0",
+    "@primeuix/themes": "2.0.3",
+    "axios": "^1.19.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.2.108",
+    "pinia": "^4.0.3",
+    "primeicons": "7.0.0",
+    "primevue": "4.5.5",
+    "tailwindcss-primeui": "^0.6.1",
+    "vue": "^3.5.41",
+    "vue-router": "^5.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.2.2"
+  }
+}

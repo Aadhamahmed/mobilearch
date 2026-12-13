@@ -1,0 +1,1279 @@
+{
+  "USERINFO": {
+    "NID": "27005051201292",
+    "USER_NAME": "debutymgr",
+    "USER_ACTIVATION": "1",
+    "BRANCH_NO": "17745",
+    "BRANCH_NAME": "مجموعة نائب المدير",
+    "JOB_TYPE_NO": "4973",
+    "JOB_NAME": "نائب المدير",
+    "RANK_NO": "8",
+    "RANK_NAME": "لواء",
+    "OFF_NAME": "وليد عدلي عطية",
+    "MGR_LEVEL": "2"
+  },
+  "UNITINFO": {
+    "HIA_UNIT_CODE": "8880000015",
+    "CALC_TNZ_UNIT_CODE": "8880000015",
+    "BRANCH_NO": "8880000015",
+    "BRANCH_NAME": "إدارة نظم المعلومات"
+  },
+  "BRANCHES": [
+    {
+      "BRANCH_NO": "17744",
+      "IS_MAIN_BRANCH": 1,
+      "BRANCH_NAME": "إحاطة السيد المدير ",
+      "CIV_ID_CARD_NO": 26609061602456,
+      "RANK_NO": 8
+    },
+    {
+      "BRANCH_NO": "71921",
+      "IS_MAIN_BRANCH": 1,
+      "BRANCH_NAME": "احتياجات",
+      "CIV_ID_CARD_NO": 27111111600111,
+      "RANK_NO": 8
+    },
+    {
+      "BRANCH_NO": "50000",
+      "IS_MAIN_BRANCH": 1,
+      "BRANCH_NAME": "التطوير والتامين الفني",
+      "CIV_ID_CARD_NO": 27501112103078,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "72922",
+      "IS_MAIN_BRANCH": 1,
+      "BRANCH_NAME": "الذكاء الاصطناعي",
+      "CIV_ID_CARD_NO": 26612110102511,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "17772",
+      "IS_MAIN_BRANCH": 1,
+      "BRANCH_NAME": "السكرتارية/ماليات",
+      "CIV_ID_CARD_NO": 28109260101339,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "9990759013",
+      "IS_MAIN_BRANCH": 1,
+      "BRANCH_NAME": "العاصمة الادارية",
+      "CIV_ID_CARD_NO": 27803041403133,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "17755",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "اليه القيادة والسيطرة",
+      "CIV_ID_CARD_NO": 27106092101856,
+      "RANK_NO": 8
+    },
+    {
+      "BRANCH_NO": "17746",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "تخطيط / تدريب",
+      "CIV_ID_CARD_NO": 27301051500556,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "17764",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "تفتيش",
+      "CIV_ID_CARD_NO": 29807111302288,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "17770",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "تنظيم وادارة",
+      "CIV_ID_CARD_NO": 27303290102051,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "71914",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "حرب المعلومات",
+      "CIV_ID_CARD_NO": 27303012104299,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "17769",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "شئون ضباط",
+      "CIV_ID_CARD_NO": 27803170100554,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "17745",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "مجموعة نائب المدير ",
+      "CIV_ID_CARD_NO": 27005051201292,
+      "RANK_NO": 8
+    },
+    {
+      "BRANCH_NO": "21832",
+      "IS_MAIN_BRANCH": 1,
+
+      "BRANCH_NAME": "مفرزة الامن",
+      "CIV_ID_CARD_NO": 28408112403331,
+      "RANK_NO": 5
+    },
+    {
+      "BRANCH_NO": "17771",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "نظم المعلومات",
+      "CIV_ID_CARD_NO": 29312041200888,
+      "RANK_NO": 4
+    },
+    {
+      "BRANCH_NO": "71920",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "نظم وبحوث",
+      "CIV_ID_CARD_NO": 27112112200171,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "9990760008",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الامن",
+      "CIV_ID_CARD_NO": 28605011206314,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "22457",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الفحص",
+      "CIV_ID_CARD_NO": 29008191700376,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "22459",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم مراقبة عهدة أجهزة الميكروفيلم",
+      "CIV_ID_CARD_NO": 28701151701756,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "22460",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم مراقبة عهده المعدات التكميليه",
+      "CIV_ID_CARD_NO": 29903011402339,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "22462",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الخدمه والتنقلات",
+      "CIV_ID_CARD_NO": 28210162201093,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "22467",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم التنظيم والمرتبات",
+      "CIV_ID_CARD_NO": 28802161800974,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "71915",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم التخطيط الاستراتيجى",
+      "CIV_ID_CARD_NO": 28801071201218,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "71916",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم بحوث وتطوير حرب المعلومات",
+      "CIV_ID_CARD_NO": 29809052105431,
+      "RANK_NO": 2
+    },
+    {
+      "BRANCH_NO": "71917",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم معلومات العمليات",
+      "CIV_ID_CARD_NO": 29810291700099,
+      "RANK_NO": 2
+    },
+    {
+      "BRANCH_NO": "71926",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع الشئون الفنيه",
+      "CIV_ID_CARD_NO": 29501200104852,
+      "RANK_NO": 3
+    },
+    {
+      "BRANCH_NO": "71927",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم التخطيط للصيانه",
+      "CIV_ID_CARD_NO": 28103011807673,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "9990759009",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع الدعم الفني",
+      "CIV_ID_CARD_NO": 27211150106799,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "9990759010",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "(2)  مركز نظم المعلومات المتكامل",
+      "CIV_ID_CARD_NO": 27603272102951,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "9990759999",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "مركز التامين والامداد  الفني لمعدات نظم المعلومات",
+      "CIV_ID_CARD_NO": 27603092101256,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "9990760000",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع التطوير",
+      "CIV_ID_CARD_NO": 30005101503611,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "9990760001",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "ارشيف مركز الامداد والتامين الفني لمعدات نظم المعلومات",
+      "CIV_ID_CARD_NO": 29312041200874,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "9990760003",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الضمانات",
+      "CIV_ID_CARD_NO": 28610301601113,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "9990760004",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الصيانة",
+      "CIV_ID_CARD_NO": 28503101403278,
+      "RANK_NO": 1
+    },
+    {
+      "BRANCH_NO": "9990760005",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الاعفاء الضريبي",
+      "CIV_ID_CARD_NO": 29312041200101,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "9990760006",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم النشر والعروض",
+      "CIV_ID_CARD_NO": 29312041200102,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "9990760007",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "ارشيف اتجاه الذكاء الاصطناعي",
+      "CIV_ID_CARD_NO": 28704141301694,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "22455",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الميزانيه والحسابات",
+      "CIV_ID_CARD_NO": 28909281402939,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "22451",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم تفتيش الاجهزة والمعدات الفنيه",
+      "CIV_ID_CARD_NO": 12345678910125,
+      "RANK_NO": 3
+    },
+    {
+      "BRANCH_NO": "21946",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الأدارة المحلية والأرشيف",
+      "CIV_ID_CARD_NO": 28710141600535,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "21937",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "مركز الحاسب الآلى",
+      "CIV_ID_CARD_NO": 29607160100533,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "21861",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الاقتناء",
+      "CIV_ID_CARD_NO": 29311151701757,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "21845",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم تخطيط ومتابعة عمليات",
+      "CIV_ID_CARD_NO": 1111,
+      "RANK_NO": -1
+    },
+    {
+      "BRANCH_NO": "21838",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم التدريب التخصصى والعام",
+      "CIV_ID_CARD_NO": 28608160103455,
+      "RANK_NO": 5
+    },
+    {
+      "BRANCH_NO": "21833",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم الخطط",
+      "CIV_ID_CARD_NO": 28501078800351,
+      "RANK_NO": 5
+    },
+    {
+      "BRANCH_NO": "17768",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع مراقبة العهدة",
+      "CIV_ID_CARD_NO": 27204070101838,
+      "RANK_NO": 4
+    },
+    {
+      "BRANCH_NO": "17767",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع الامداد",
+      "CIV_ID_CARD_NO": 28005010106131,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "17766",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع التموين",
+      "CIV_ID_CARD_NO": 28107032101717,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "17753",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع اقتناء الاجهزة الالية",
+      "CIV_ID_CARD_NO": 28210201201152,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "17750",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع المتابعة",
+      "CIV_ID_CARD_NO": 27601070104038,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "17749",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع العمليات",
+      "CIV_ID_CARD_NO": 28105100104077,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "17748",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع التدريب",
+      "CIV_ID_CARD_NO": 27403171702118,
+      "RANK_NO": 7
+    },
+    {
+      "BRANCH_NO": "17747",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "فرع التخطيط",
+      "CIV_ID_CARD_NO": 28102140104038,
+      "RANK_NO": 6
+    },
+    {
+      "BRANCH_NO": "22456",
+      "IS_MAIN_BRANCH": 0,
+      "BRANCH_NAME": "قسم مراجعة لجان",
+      "CIV_ID_CARD_NO": 28005132102772,
+      "RANK_NO": 5
+    }
+  ],
+  "OFFICERS": [
+    {
+      "BRANCH_NO": "71926",
+      "BRANCH_NAME": "فرع الشئون الفنيه // مجموعة مساعد المدير للاحتياجات والشئون الفنيه // مجموعة مدير الادارة // رئاسة اداره نظم المعلومات القوات المسلحة",
+      "RANK_NAME": "نقيب",
+      "RANK_NO": 3,
+      "OFF_NAME": "محمد ياسر رضا امام خليفه",
+      "NID": "29501200104852",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22455",
+      "BRANCH_NAME": "قسم الميزانيه والحسابات",
+      "RANK_NAME": "مقدم مالى",
+      "RANK_NO": 5,
+      "OFF_NAME": "عصام سيد احمد طه",
+      "NID": "26801281300912",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17767",
+      "BRANCH_NAME": "فرع الامداد // مجموعة مساعد المدير للاحتياجات والشئون الفنيه // مجموعة مدير الادارة // رئاسة اداره نظم المعلومات القوات المسلحة",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "مصطفي النبراوي",
+      "NID": "28005010106131",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71914",
+      "BRANCH_NAME": "فرع حرب المعلومات",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "عمرو مجدى محمد مرجان",
+      "NID": "27303012104299",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17753",
+      "BRANCH_NAME": "فرع اقتناء الاجهزة الالية",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "سامح احمد عباس احمد ابراهيم",
+      "NID": "28210201201152",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17769",
+      "BRANCH_NAME": "فرع شئون الضباط",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "محمد عمر رمضان عمر خليل",
+      "NID": "27803170100554",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17744",
+      "BRANCH_NAME": "مجموعة مدير الادارة",
+      "RANK_NAME": "لواء",
+      "RANK_NO": 8,
+      "OFF_NAME": "توفيق مختار توفيق ",
+      "NID": "26609061602456",
+      "IS_COMM": "true"
+    },
+    {
+      "BRANCH_NO": "21838",
+      "BRANCH_NAME": "قسم التدريب التخصصى والعام",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "احمد محروس",
+      "NID": "28409261300479",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21845",
+      "BRANCH_NAME": "قسم تخطيط ومتابعة عمليات",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "احمد محمد نصر",
+      "NID": "1111",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17785",
+      "BRANCH_NAME": "فرع سكرتارية والادارة المحلية",
+      "RANK_NAME": "جندي",
+      "RANK_NO": -2,
+      "OFF_NAME": "عبدالرحمن محمد",
+      "NID": "29508242201178",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71915",
+      "BRANCH_NAME": "قسم التخطيط الاستراتيجى",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": 3,
+      "OFF_NAME": "ممدوح محمد",
+      "NID": "28304191201757",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": null,
+      "BRANCH_NAME": null,
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "مروان جمال الدين حسن خليل",
+      "NID": "28311080103591",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": null,
+      "BRANCH_NAME": null,
+      "RANK_NAME": "نقيب",
+      "RANK_NO": 3,
+      "OFF_NAME": "عمر محمد محمد عبدالسلام فوده",
+      "NID": "28910241301739",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "72922",
+      "BRANCH_NAME": "مساعد المدير للذكاء الاصطناعي والانظمة الذكية",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "أحمد أحمد عبدالوهاب",
+      "NID": "26612110102511",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71921",
+      "BRANCH_NAME": "مجموعة مساعد المدير للاحتياجات والشئون الفنيه",
+      "RANK_NAME": "لواء",
+      "RANK_NO": 8,
+      "OFF_NAME": "ايمن عبداللة سالم سمسم",
+      "NID": "27111111600111",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17766",
+      "BRANCH_NAME": "فرع التموين",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "ايمن محمد ابو بكر ",
+      "NID": "28107032101717",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22456",
+      "BRANCH_NAME": "قسم مراجعة لجان",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "أحمد منير أحمد عبدالحميد",
+      "NID": "28005132102772",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22462",
+      "BRANCH_NAME": "قسم الخدمه والتنقلات",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "تامر محمد ناجى سليمان على",
+      "NID": "28210162201093",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17770",
+      "BRANCH_NAME": "فرع التنظيم والادارة",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "محمد على محمد مهران",
+      "NID": "27303290102051",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21832",
+      "BRANCH_NAME": "مفرزة الأمن",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "مروان احمد عمار",
+      "NID": "28408112403331",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "احمد محمد شحات سليم عبدالرحيم",
+      "NID": "28601041405413",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "محمود احمد عباس مرسى",
+      "NID": "28611171300333",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "اسلام عبدالرحمن محمد محمد حسن",
+      "NID": "28909021401076",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "محمد عبدالعزيز نوح عبدالعزيز احمد",
+      "NID": "28905042700094",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "نقيب",
+      "RANK_NO": 3,
+      "OFF_NAME": "احمد ضياء الدين بكر محمد",
+      "NID": "29102240100971",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "ملازم أول",
+      "RANK_NO": 2,
+      "OFF_NAME": "محمود فتحى رزق خالد",
+      "NID": "29409160103897",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17745",
+      "BRANCH_NAME": "مجموعة نائب المدير",
+      "RANK_NAME": "لواء",
+      "RANK_NO": 8,
+      "OFF_NAME": "وليد عدلي عطية",
+      "NID": "27005051201292",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17748",
+      "BRANCH_NAME": "فرع التدريب",
+      "RANK_NAME": "عميد أح",
+      "RANK_NO": 7,
+      "OFF_NAME": "محمد ربيع",
+      "NID": "27403171702118",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17747",
+      "BRANCH_NAME": "فرع التخطيط",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "هانى جمال الدين عبدالحميد محمد",
+      "NID": "28102140104038",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17755",
+      "BRANCH_NAME": "مجموعة مساعد المدير لالية القيادة والسيطرة",
+      "RANK_NAME": "لواء",
+      "RANK_NO": 8,
+      "OFF_NAME": "تامر غراب",
+      "NID": "27106092101856",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17755",
+      "BRANCH_NAME": "مجموعة مساعد المدير لالية القيادة والسيطرة",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "مصطفى مختار امين الشناوى",
+      "NID": "28409231700219",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17755",
+      "BRANCH_NAME": "مجموعة مساعد المدير لالية القيادة والسيطرة",
+      "RANK_NAME": "نقيب",
+      "RANK_NO": 3,
+      "OFF_NAME": "اسلام محمد عبدالرحمن عبدالموجود",
+      "NID": "28804122502217",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22451",
+      "BRANCH_NAME": "قسم تفتيش الاجهزة والمعدات الفنيه",
+      "RANK_NAME": "ملازم أول",
+      "RANK_NO": 2,
+      "OFF_NAME": "ادمن عام",
+      "NID": "14785236998745",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990759009",
+      "BRANCH_NAME": "فرع الدعم الفني",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "حسام عبد العزير",
+      "NID": "27211150106799",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17768",
+      "BRANCH_NAME": "فرع مراقبة العهدة",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "علاء منير عبدالرازق محمد",
+      "NID": "27204070101838",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21833",
+      "BRANCH_NAME": "قسم الخطط",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "عمرو يسري التلاوي",
+      "NID": "28501078800351",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17772",
+      "BRANCH_NAME": "فرع السكرتارية والادارة المحلية",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "محمد محسن محبوب محمد على",
+      "NID": "28109260101339",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71920",
+      "BRANCH_NAME": "مجموعة مساعد المدير لاقتناء النظم والبحوث",
+      "RANK_NAME": "عميد أح",
+      "RANK_NO": 7,
+      "OFF_NAME": "عمرو فاروق حسن الامام (النظم و البحوث)",
+      "NID": "27112112200171",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17753",
+      "BRANCH_NAME": "فرع اقتناء الاجهزة الالية",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "عبدالله محمود حمدي محمد ابراهيم ",
+      "NID": "28012068800378",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "حمدى محمود على النجار",
+      "NID": "28207031500051",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "كريم احمد مصطفى عبدالرحمن",
+      "NID": "28704292102278",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17756",
+      "BRANCH_NAME": "فرع نظم عمليات ومعلومات الية القيادة والسيطرة",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "احمد حسين محمد عبدالوهاب",
+      "NID": "28309011316413",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17747",
+      "BRANCH_NAME": "فرع التخطيط",
+      "RANK_NAME": "عقيد أح",
+      "RANK_NO": 6,
+      "OFF_NAME": "أحمد محمد العناني",
+      "NID": "77777777777777",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17749",
+      "BRANCH_NAME": "فرع العمليات",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "محمد عبد المنعم محمد احمد جبر",
+      "NID": "28105100104077",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "50000",
+      "BRANCH_NAME": "مج مساعد المدير للتطوير والتامين الفني",
+      "RANK_NAME": "عميد ",
+      "RANK_NO": 7,
+      "OFF_NAME": "حسام عبد العزيز",
+      "NID": "12569874356895",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17750",
+      "BRANCH_NAME": "فرع المتابعة",
+      "RANK_NAME": "مساعد أول",
+      "RANK_NO": -1,
+      "OFF_NAME": "عمرو سعد بسيوني",
+      "NID": "12456789101124",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21833",
+      "BRANCH_NAME": "قسم الخطط",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "علي خميس عبد الجواد",
+      "NID": "28802061904198",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17753",
+      "BRANCH_NAME": "فرع اقتناء الاجهزة الالية",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "محمود محمد عبدالسميع محمد حموده",
+      "NID": "29004191301271",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22451",
+      "BRANCH_NAME": "قسم تفتيش الاجهزة والمعدات الفنيه",
+      "RANK_NAME": "نقيب",
+      "RANK_NO": 3,
+      "OFF_NAME": "test",
+      "NID": "12345678910125",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21861",
+      "BRANCH_NAME": "قسم الاقتناء",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "ارشيف اتجاه النظم ",
+      "NID": "29311151701757",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22462",
+      "BRANCH_NAME": "قسم الخدمه والتنقلات",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "مصطفي السيدمحمد محمد",
+      "NID": "28403061202296",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17750",
+      "BRANCH_NAME": "فرع المتابعة",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "وائل العناني عبدالحميد موسي",
+      "NID": "27601070104038",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22467",
+      "BRANCH_NAME": "قسم التنظيم والمرتبات",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "احمد يوسف محمد الخولي",
+      "NID": "28802161800974",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21946",
+      "BRANCH_NAME": "قسم الأدارة المحلية والأرشيف",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "محمد مجدي المنسي",
+      "NID": "28710141600535",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71927",
+      "BRANCH_NAME": "قسم التخطيط للصيانه",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "صبرى عزت عبدالله عبدالحكيم",
+      "NID": "28103011807673",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22457",
+      "BRANCH_NAME": "قسم الفحص",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "محمد احمند محمد رياب",
+      "NID": "29008191700376",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22459",
+      "BRANCH_NAME": "قسم مراقبة عهدة أجهزة الميكروفيلم",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "مبروك عبدالمنعم سليمان",
+      "NID": "28701151701756",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71915",
+      "BRANCH_NAME": "قسم التخطيط الاستراتيجى",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "عبدالسلام محمد عبدالمعطي",
+      "NID": "28801071201218",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "50000",
+      "BRANCH_NAME": "مج مساعد المدير للتطوير والتامين الفني",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "اسلام محروس عبدالمحصي عبدالفتاح",
+      "NID": "29602251400732",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990759013",
+      "BRANCH_NAME": "مشروع العاصمة الإدارية",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "حسام السباعي الزيادي",
+      "NID": "27803041403133",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21937",
+      "BRANCH_NAME": "مركز الحاسب الآلى",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "احمد حمدى",
+      "NID": "29607160100533",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71917",
+      "BRANCH_NAME": "قسم معلومات العمليات",
+      "RANK_NAME": "ملازم أول",
+      "RANK_NO": 2,
+      "OFF_NAME": "كريم حسين عبدالملك القاضي",
+      "NID": "29810291700099",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71916",
+      "BRANCH_NAME": "قسم بحوث وتطوير حرب المعلومات",
+      "RANK_NAME": "ملازم أول",
+      "RANK_NO": 2,
+      "OFF_NAME": "محمد حسام عصمت محمود خليل ",
+      "NID": "29809052105431",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71918",
+      "BRANCH_NAME": "قسم حرب المعلومات",
+      "RANK_NAME": "ملازم أول",
+      "RANK_NO": 2,
+      "OFF_NAME": "احمد ابراهيم لطفي ",
+      "NID": "29610241200312",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71918",
+      "BRANCH_NAME": "قسم حرب المعلومات",
+      "RANK_NAME": "ملازم أول",
+      "RANK_NO": 2,
+      "OFF_NAME": "محمد حسن عبدالغفار دسوقي ",
+      "NID": "29712190101672",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "71916",
+      "BRANCH_NAME": "قسم بحوث وتطوير حرب المعلومات",
+      "RANK_NAME": "ملازم أول",
+      "RANK_NO": 2,
+      "OFF_NAME": "عمرو عادل عبدالحميد ماضي",
+      "NID": "29710011610451",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17753",
+      "BRANCH_NAME": "فرع اقتناء الاجهزة الالية",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "محمد مصطفى",
+      "NID": "28603100101853",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990759010",
+      "BRANCH_NAME": "(2)  مركز نظم المعلومات المتكامل",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "عمرو عبدالرحمن محمد سيف",
+      "NID": "27603272102951",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17746",
+      "BRANCH_NAME": "مج مساعدالمديرللتخطيط والتدريب والعمليات والمتابعة",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "محمد نبيل محمد صبري",
+      "NID": "27301051500556",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "50000",
+      "BRANCH_NAME": "مج مساعد المدير للتطوير والتامين الفني",
+      "RANK_NAME": "عميد أح",
+      "RANK_NO": 7,
+      "OFF_NAME": " عمرو فاروق حسن الامام (تطوير و تأمين فني)",
+      "NID": "27501112103078",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "21838",
+      "BRANCH_NAME": "قسم التدريب التخصصى والعام",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "أحمد مجدى",
+      "NID": "28608160103455",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17764",
+      "BRANCH_NAME": "فرع التفتيش",
+      "RANK_NAME": "عميد",
+      "RANK_NO": 7,
+      "OFF_NAME": "صبحى عبدالحميد حنفى محمد",
+      "NID": "29807111302288",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17753",
+      "BRANCH_NAME": "فرع اقتناء الاجهزة الالية",
+      "RANK_NAME": "مقدم",
+      "RANK_NO": 5,
+      "OFF_NAME": "محمد حامد",
+      "NID": "28405211900151",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17753",
+      "BRANCH_NAME": "فرع اقتناء الاجهزة الالية",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "محمد يوسف",
+      "NID": "28905241200457",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17771",
+      "BRANCH_NAME": "فرع نظم معلومات مستوى( هـ )",
+      "RANK_NAME": "رائد",
+      "RANK_NO": 4,
+      "OFF_NAME": "حسام منسي",
+      "NID": "29312041200888",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760000",
+      "BRANCH_NAME": "فرع التطوير",
+      "RANK_NAME": "رقيب",
+      "RANK_NO": -1,
+      "OFF_NAME": "عبدالله فيصل حلمي عبدالقادر",
+      "NID": "30005101503611",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990759999",
+      "BRANCH_NAME": "مركز الامداد والتامين الفني لمعدات نظم المعلومات",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "السيد محمد حسن وهبه",
+      "NID": "27603092101256",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760001",
+      "BRANCH_NAME": "ارشيف مركز الامداد والتامين الفني لمعدات نظم المعلومات",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "ارشيف المركز",
+      "NID": "29312041200874",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22460",
+      "BRANCH_NAME": "قسم مراقبة عهده المعدات التكميليه",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "محمود أسامة عبد النبي",
+      "NID": "29903011402339",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17771",
+      "BRANCH_NAME": "فرع نظم معلومات مستوى( هـ )",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "محمد محمود حسن",
+      "NID": "28911151501999",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760004",
+      "BRANCH_NAME": "قسم الصيانة",
+      "RANK_NAME": "ملازم",
+      "RANK_NO": 1,
+      "OFF_NAME": "سليمان عبد العليم سليمان",
+      "NID": "28503101403278",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760005",
+      "BRANCH_NAME": "قسم الاعفاء الضريبي",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "نهال سالم",
+      "NID": "29312041200101",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760003",
+      "BRANCH_NAME": "قسم الضمانات",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "محمد عثمان ",
+      "NID": "28610301601113",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760003",
+      "BRANCH_NAME": "قسم الضمانات",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "محمود الصفتي",
+      "NID": "29311231700379",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760006",
+      "BRANCH_NAME": "قسم النشر والعروض",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "السعيد زوقي السعيد",
+      "NID": "29312041200102",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "22455",
+      "BRANCH_NAME": "قسم الميزانيه والحسابات",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "ايمن ناصر زكي",
+      "NID": "28909281402939",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760007",
+      "BRANCH_NAME": "ارشيف اتجاه الذكاء الاصطناعي",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "احمد زناتي عبد الغفار تهامي",
+      "NID": "28704141301694",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "9990760008",
+      "BRANCH_NAME": "قسم الامن",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "ايمن صبري الوتيدي",
+      "NID": "28605011206314",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17745",
+      "BRANCH_NAME": "مجموعة نائب المدير",
+      "RANK_NAME": "مساعد",
+      "RANK_NO": -1,
+      "OFF_NAME": "مكتب نائب مدير إدارة نظم المعلومات ",
+      "NID": "29409101600879",
+      "IS_COMM": "false"
+    },
+    {
+      "BRANCH_NO": "17744",
+      "BRANCH_NAME": "مجموعة مدير الادارة",
+      "RANK_NAME": "عقيد",
+      "RANK_NO": 6,
+      "OFF_NAME": "مكتب متابعة مدير الإدارة",
+      "NID": "29909020104123",
+      "IS_COMM": "false"
+    }
+  ],
+  "SIGNATURES": [
+    {
+      "SIGNATURE_NAME": "GREEN",
+      "SIGNATURE_PATH": null
+    },
+    {
+      "SIGNATURE_NAME": "GREEN",
+      "SIGNATURE_PATH": "GREEN.png"
+    },
+    {
+      "SIGNATURE_NAME": "GREEN",
+      "SIGNATURE_PATH": "GREEN.jpg"
+    },
+    {
+      "SIGNATURE_NAME": "BLUE",
+      "SIGNATURE_PATH": "BLUE.jpg"
+    },
+    {
+      "SIGNATURE_NAME": "RED",
+      "SIGNATURE_PATH": "RED.jpg"
+    },
+    {
+      "SIGNATURE_NAME": "BLACK",
+      "SIGNATURE_PATH": "BLACK.jpg"
+    },
+    {
+      "SIGNATURE_NAME": "BLACK",
+      "SIGNATURE_PATH": "BLACK.png"
+    }
+  ],
+  "TASHERAT": [
+    {
+      "DCSN_STMT_NAME": "عرض الموقف",
+      "DCSN_STMT_CODE": "202356162459"
+    },
+    {
+      "DCSN_STMT_NAME": "متابعة تنفيذ",
+      "DCSN_STMT_CODE": "20235813420"
+    },
+    {
+      "DCSN_STMT_NAME": "عرض شخصى",
+      "DCSN_STMT_CODE": "202581974315"
+    },
+    {
+      "DCSN_STMT_NAME": "التزامات",
+      "DCSN_STMT_CODE": "202581974323"
+    }
+  ],
+  "TOPLEVELS": [
+    {
+      "CIV_ID_CARD_NO": 26609061602456,
+      "OFF_NAME": "لواء - توفيق مختار توفيق "
+    },
+    {
+      "CIV_ID_CARD_NO": 28105100104077,
+      "OFF_NAME": "عقيد - محمد عبد المنعم محمد احمد جبر"
+    }
+  ]
+}

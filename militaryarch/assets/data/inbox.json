@@ -1,0 +1,113 @@
+{
+  "DOCS": [
+    {
+      "MANAGER_NOTES": " ",
+      "MGR_DIRSTRIBUTION_CONF": 1,
+      "DOC_ID": "2M20251805112915",
+      "ARC_FILE_CODE": 0,
+      "FROM_DEP_CODE": "1402105001",
+      "TO_DEP_CODE": "22451",
+      "FROM_DISRT_DEPT_CODE": "17749",
+      "DOC_NUMBER": "333",
+      "DOC_DATE": "2025/05/18",
+      "DOC_TIME": "04:54",
+      "DOC_TITLE": "test 3",
+      "SEC_CODE": 1,
+      "PRIORITY_CODE": 0,
+      "PERSON_CODE_OPTIONAL": "12345678910125",
+      "PIC_LOCATION": "2M20251805112915/2M20251805112915.pdf",
+      "DOC_IN_NO": "7687"
+    },
+    {
+      "MANAGER_NOTES": " ",
+      "MGR_DIRSTRIBUTION_CONF": 1,
+      "DOC_ID": "2M20251805112036",
+      "ARC_FILE_CODE": 0,
+      "FROM_DEP_CODE": "1300000000",
+      "TO_DEP_CODE": "22451",
+      "FROM_DISRT_DEPT_CODE": "17749",
+      "DOC_NUMBER": "111",
+      "DOC_DATE": "2025/05/18",
+      "DOC_TIME": "05:01",
+      "DOC_TITLE": "test 1",
+      "SEC_CODE": 1,
+      "PRIORITY_CODE": 0,
+      "PERSON_CODE_OPTIONAL": "12345678910125",
+      "PIC_LOCATION": "2M20251805112036/2M20251805112036.pdf",
+      "DOC_IN_NO": "7685"
+    },
+    {
+      "MANAGER_NOTES": " ",
+      "MGR_DIRSTRIBUTION_CONF": 1,
+      "DOC_ID": "2M20251805112455",
+      "ARC_FILE_CODE": 0,
+      "FROM_DEP_CODE": "1403201001",
+      "TO_DEP_CODE": "22451",
+      "FROM_DISRT_DEPT_CODE": "17749",
+      "DOC_NUMBER": "222",
+      "DOC_DATE": "2025/05/18",
+      "DOC_TIME": "12:29",
+      "DOC_TITLE": "test 2 ",
+      "SEC_CODE": 1,
+      "PRIORITY_CODE": 0,
+      "PERSON_CODE_OPTIONAL": "12345678910125",
+      "PIC_LOCATION": "2M20251805112455/2M20251805112455.pdf",
+      "DOC_IN_NO": "7686"
+    },
+    {
+      "MANAGER_NOTES": " ",
+      "MGR_DIRSTRIBUTION_CONF": 1,
+      "DOC_ID": "2M20251805113221",
+      "ARC_FILE_CODE": 0,
+      "FROM_DEP_CODE": "1617006001",
+      "TO_DEP_CODE": "22451",
+      "FROM_DISRT_DEPT_CODE": "17749",
+      "DOC_NUMBER": "444",
+      "DOC_DATE": "2025/05/18",
+      "DOC_TIME": "05:03",
+      "DOC_TITLE": "test 4 ",
+      "SEC_CODE": 1,
+      "PRIORITY_CODE": 0,
+      "PERSON_CODE_OPTIONAL": "12345678910125",
+      "PIC_LOCATION": "2M20251805113221/2M20251805113221.pdf",
+      "DOC_IN_NO": "7688"
+    }
+  ],
+  "SUBS": [],
+  "DEPNAMEACC": [
+    {
+      "DEP_NAME_ACC": "رئاسة اداره المطبوعات والنشر",
+      "FROM_DEP_CODE": "1300000000"
+    },
+    {
+      "DEP_NAME_ACC": "المستودع الرئيسي لمعدات نظم المعلومات",
+      "FROM_DEP_CODE": "1403201001"
+    },
+    {
+      "DEP_NAME_ACC": "الاكاديميه الطبيه العسكريه",
+      "FROM_DEP_CODE": "1617006001"
+    },
+    {
+      "DEP_NAME_ACC": "مركز المعلومات الرئيسى",
+      "FROM_DEP_CODE": "1402105001"
+    }
+  ],
+  "DISRTDEPTNAMES": [
+    {
+      "FROM_DISRT_DEPT_NAME": "فرع العمليات",
+      "FROM_DISRT_DEPT_CODE": "17749"
+    }
+  ],
+  "RELATEDDOCS": [
+    {
+      "DOC_ID": "1M20252104104721",
+      "DOCNUM": "11111111111",
+      "PARENT_DOC_ID": "2M20251805113221",
+      "PARENTDOCNUM": "444",
+      "DOC_TITLE": " تجربة test arch",
+      "TO_DEP_NAME": "إدارة نظم المعلومات,فرع العمليات",
+      "DOC_DATE": "2025/04/21",
+      "PIC_LOCATION": "1M20252104104721/1M20252104104721.pdf"
+    }
+  ]
+}

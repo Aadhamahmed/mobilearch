@@ -1,0 +1,2 @@
+D:/projects/digital archive/digital-military-archive-master/digital-military-archive-master/android/app/.cxx/Debug/5zl5oi27/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/projects/digital archive/digital-military-archive-master/digital-military-archive-master/android/app/.cxx/Debug/5zl5oi27/armeabi-v7a/CMakeFiles/rebuild_cache.dir

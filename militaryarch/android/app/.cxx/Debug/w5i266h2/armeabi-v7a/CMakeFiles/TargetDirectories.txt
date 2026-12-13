@@ -1,0 +1,2 @@
+D:/flutter_projects/newarchieve/android/app/.cxx/Debug/w5i266h2/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/flutter_projects/newarchieve/android/app/.cxx/Debug/w5i266h2/armeabi-v7a/CMakeFiles/rebuild_cache.dir

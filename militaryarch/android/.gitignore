@@ -1,0 +1,14 @@
+/.gradle
+.kotlin/
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+
+# Personal/local signing — keep ignored by default.
+# Team shared release keystore is tracked so MDM updates keep the same signature.
+key.properties
+**/*.keystore
+**/*.jks
+!key.properties
+!app/shared-release.keystore
+!key.properties.example
